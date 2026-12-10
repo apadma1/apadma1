@@ -8,7 +8,7 @@ I'm a first-year **Aeronautical & Astronautical Engineering** student at **Purdu
 
 | Project | What it is | Stack |
 | --- | --- | --- |
-| [**apify-actors**](https://github.com/apadma1/apify-actors) | Open-source web-scraping and data tools for the Apify platform. The first one, a Career Site Jobs Scraper, pulls open jobs from Workday, Greenhouse, Lever, Ashby, SmartRecruiters and Workable and has a "new jobs only" monitor mode. It includes CI, tests and a dated build log. | Node.js, Apify SDK |
+| [**apify-actors**](https://github.com/apadma1/apify-actors) | Open-source web-scraping and data tools for the Apify platform. The first one, a Career Site Jobs Scraper, pulls open jobs from Workday, Greenhouse, Lever, Ashby, SmartRecruiters and Workable and has a "new jobs only" monitor mode. It includes CI, tests and a dated build log. | Node.js, Apify SDK, Crawlee, GitHub Actions |
 | [**Alidade**](https://github.com/apadma1/alidade) | A Raspberry Pi 5 box next to the telescope that runs it over INDI / ASCOM Alpaca, plate-solves and live-stacks on the device, and shows a red, night-safe HUD in smart glasses. You control it by voice, and the core controls work offline. *Pre-prototype: design docs and roadmap are in the repo, no code yet.* | Python, C++ (planned) |
 | [**BoilerHouse AI**](https://github.com/karthkkjr/boilerhouse-ai) | A fully local, open-source AI housing assistant that helps Purdue students compare West Lafayette apartments with a weighted, explainable decision matrix. Built by a team at the Hello World Hacktoberfest Hack Day (Oct 2026). I did the Streamlit UI, the demo and the weighted-matrix display. | Python, Gemma 4, Ollama, Hermes Agent, Streamlit |
 | **Rumoca Resistojet Model** *(private repo)* | A personal learning project: a generic resistojet heating element and xenon engine modeled in Modelica, simulated with Rumoca, and replayed in an interactive Three.js viewer. Every parameter is tagged as sourced, design or assumed, with citations. | Modelica, Rumoca, Python, Three.js |
@@ -27,6 +27,7 @@ I'm a first-year **Aeronautical & Astronautical Engineering** student at **Purdu
 - **Simulation & CAD:** Modelica (Rumoca) · ANSYS (intro FEA, Fluent) · Fusion 360 · OpenRocket · AGI STK
 - **Hardware:** Raspberry Pi · Teensy 4.1 · Arduino · ESP32 · IMU integration · PWM motor drive
 - **Controls:** PID control · Kalman filter
+- **Web & data tools:** Node.js · Apify SDK · Crawlee · GitHub Actions
 - **Tools:** Git/GitHub · Linux · Claude Code · Apify
 
 ## 📫 Find me
