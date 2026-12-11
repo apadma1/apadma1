@@ -1,10 +1,10 @@
-# Hi, I'm Anish Padma 👋
+# Hi, I'm Anish Padma
 
 I'm a first-year **Aeronautical & Astronautical Engineering** student at **Purdue University** (Class of 2030). I work on spacecraft propulsion, aerospace software, and AI/automation tools.
 
-🔭 **Now:** ResistoJet heating-element subteam, PURPL Electric Propulsion · building **Alidade**, a voice-controlled telescope HUD for smart glasses · publishing data tools on the Apify Store
+**Now:** ResistoJet heating-element subteam, PURPL Electric Propulsion · building **Alidade**, a voice-controlled telescope HUD for smart glasses · publishing data tools on the Apify Store
 
-## 🚀 Featured projects
+## Featured projects
 
 | Project | What it is | Stack |
 | --- | --- | --- |
@@ -20,7 +20,7 @@ I'm a first-year **Aeronautical & Astronautical Engineering** student at **Purdu
 - **U.S. Navy Undersea Technology Apprenticeship Program (NUWC Newport):** Built a camera- and IMU-equipped ROV on a five-person team and owned its Raspberry Pi motor control (Python, Linux). Traced IMU interference to motor magnetic fields and PWM noise. (2025)
 - **NJCCIC (NJ Office of Homeland Security & Preparedness), Advanced Cybersecurity Intern:** Co-authored research on AI-driven attacks and defenses for remotely operated vehicle wireless links. (2026)
 
-## 🛠️ Tech
+## Tech
 
 - **Languages:** Python · C · C++ · Java · JavaScript · MATLAB
 - **Simulation & CAD:** Modelica (Rumoca) · ANSYS (intro FEA, Fluent) · Fusion 360 · OpenRocket · AGI STK
@@ -29,6 +29,6 @@ I'm a first-year **Aeronautical & Astronautical Engineering** student at **Purdu
 - **Web & data tools:** Node.js · Apify SDK · Crawlee · GitHub Actions
 - **Tools:** Git/GitHub · Linux · Claude Code · Apify
 
-## 📫 Find me
+## Find me
 
 - LinkedIn: [linkedin.com/in/anish-p-7b7860301](https://www.linkedin.com/in/anish-p-7b7860301)
